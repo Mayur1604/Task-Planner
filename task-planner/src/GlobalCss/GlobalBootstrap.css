@@ -1,0 +1,55 @@
+/* --- SHARED TEAM DESIGN SYSTEM --- */
+
+/* Background and Font */
+body {
+    background-color: #f4f7f9;
+    font-family: 'Inter', -apple-system, sans-serif;
+  }
+  
+  /* Standardized Card - Use this for every section */
+  .task-card {
+    border: none !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+    background: #ffffff;
+    padding: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  /* Header style with a dynamic bottom border */
+  .task-header {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #e9ecef;
+  }
+  
+  /* Color accents for different roles */
+  .accent-organiser { border-color: #0d6efd !important; color: #0d6efd; }
+  .accent-employee { border-color: #198754 !important; color: #198754; }
+  .accent-collector { border-color: #212529 !important; color: #212529; }
+  
+  /* Unified Form Elements */
+  .task-input {
+    border-radius: 8px !important;
+    padding: 0.6rem 1rem !important;
+    border: 1px solid #ced4da !important;
+  }
+  
+  .task-input:focus {
+    border-color: #0d6efd !important;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.1) !important;
+  }
+  
+  /* Unified Buttons */
+  .task-btn {
+    border-radius: 8px !important;
+    padding: 10px 24px !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease-in-out !important;
+  }
+  
+  .task-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(90%);
+  }
